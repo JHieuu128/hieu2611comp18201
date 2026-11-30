@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ — Miền Ngon Vị Nam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark brand-mark-vn" aria-hidden="true"><svg viewBox="0 0 36 24" width="24" height="16" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="24" rx="3" fill="#DA251D"/><polygon points="18,4.2 19.76,9.62 25.46,9.62 20.85,12.97 22.61,18.38 18,15.04 13.39,18.38 15.15,12.97 10.54,9.62 16.24,9.62" fill="#FFCD00"/></svg></span><span>Miền Ngon Vị Nam</span>
+      </a>
+      <nav class="nav-menu" id="navMenu" aria-label="Điều hướng chính">
+        <a href="index.html" class="nav-link">Trang chủ</a>
+        <a href="about.html" class="nav-link">Giới thiệu</a>
+        <a href="products.html" class="nav-link">Đặc sản</a>
+        <a href="contact.html" class="nav-link active">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="account-trigger" id="accountTrigger" aria-label="Mở tài khoản">
+          <span class="account-avatar" id="headerAvatar">?</span>
+          <span class="account-label" id="headerAccountLabel">Tài khoản</span>
+        </button>
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Mở menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow">Kết nối cùng Vị Nam</span>
+        <h1>Liên hệ &amp; Góp ý</h1>
+        <p>Bạn có gợi ý món đặc sản mới, câu chuyện ẩm thực quê nhà hay đóng góp cải thiện website? Hãy gửi lời nhắn cho chúng tôi.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="contact-grid">
+          <aside class="info-card reveal">
+            <h2>Thông tin liên hệ</h2>
+            <p class="section-subtitle">Đội ngũ biên tập Vị Nam luôn sẵn lòng lắng nghe phản hồi từ bạn đọc.</p>
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-icon">ĐC</div>
+                <div>
+                  <strong>Địa chỉ văn phòng</strong>
+                  <span>128 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon">@</div>
+                <div>
+                  <strong>Email hỗ trợ</strong>
+                  <span>lienhe@vinam.vn</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon">GV</div>
+                <div>
+                  <strong>Giờ làm việc</strong>
+                  <span>Thứ 2 – Thứ 7: 08:00 – 18:00 (Nghỉ Chủ nhật &amp; Lễ)</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <section class="form-card reveal" aria-labelledby="contactFormHeading">
+            <h2 id="contactFormHeading">Gửi góp ý của bạn</h2>
+            <p class="section-subtitle">Vui lòng điền đầy đủ thông tin bên dưới. Góp ý sẽ được lưu và hiển thị ngay tại trang này.</p>
+            <form id="contactForm" style="margin-top: 20px;" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="contactName">Họ và tên</label>
+                <input type="text" id="contactName" class="form-input" placeholder="Nhập họ và tên của bạn">
+                <span class="error-msg" id="errContactName"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactEmail">Địa chỉ Email</label>
+                <input type="email" id="contactEmail" class="form-input" placeholder="ban@example.com">
+                <span class="error-msg" id="errContactEmail"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactTopic">Chủ đề</label>
+                <select id="contactTopic" class="form-select">
+                  <option value="">-- Chọn chủ đề góp ý --</option>
+                  <option value="Đề xuất đặc sản mới">Đề xuất đặc sản mới</option>
+                  <option value="Góp ý nội dung &amp; hình ảnh">Góp ý nội dung &amp; hình ảnh</option>
+                  <option value="Hợp tác quảng bá ẩm thực">Hợp tác quảng bá ẩm thực</option>
+                  <option value="Khác">Khác</option>
+                </select>
+                <span class="error-msg" id="errContactTopic"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactMessage">Nội dung góp ý</label>
+                <textarea id="contactMessage" class="form-textarea" placeholder="Nhập nội dung tối thiểu 10 ký tự..."></textarea>
+                <span class="error-msg" id="errContactMessage"></span>
+              </div>
+              <button type="submit" class="btn btn-primary">Gửi góp ý</button>
+            </form>
+          </section>
+        </div>
+
+        <section class="feedback-section reveal" aria-labelledby="feedbackListHeading">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow">Cộng đồng chia sẻ</span>
+              <h2 class="section-title" id="feedbackListHeading">Góp ý đã gửi</h2>
+            </div>
+            <span id="feedbackCount" class="section-subtitle">0 góp ý</span>
+          </div>
+          <div class="feedback-list" id="feedbackList"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <span class="brand-mark brand-mark-vn" aria-hidden="true"><svg viewBox="0 0 36 24" width="24" height="16" xmlns="http://www.w3.org/2000/svg"><rect width="36" height="24" rx="3" fill="#DA251D"/><polygon points="18,4.2 19.76,9.62 25.46,9.62 20.85,12.97 22.61,18.38 18,15.04 13.39,18.38 15.15,12.97 10.54,9.62 16.24,9.62" fill="#FFCD00"/></svg></span><span>Miền Ngon Vị Nam</span>
+          </a>
+          <p class="footer-desc">
+            Không gian giới thiệu, lưu giữ và lan tỏa những món ăn đặc sản đậm đà bản sắc Miền Nam Việt Nam.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-title">Khám phá</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="about.html">Giới thiệu</a></li>
+            <li><a href="products.html">Danh sách đặc sản</a></li>
+            <li><a href="contact.html">Liên hệ &amp; Góp ý</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Liên hệ</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html">128 Nguyễn Huệ, Quận 1, TP. HCM</a></li>
+            <li><a href="mailto:lienhe@vinam.vn">lienhe@vinam.vn</a></li>
+            <li><a href="contact.html">Thứ 2 – Thứ 7: 08:00 – 18:00</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Miền Ngon Vị Nam. Gìn giữ tinh hoa ẩm thực Miền Nam.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
